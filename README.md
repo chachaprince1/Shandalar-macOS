@@ -67,10 +67,8 @@ Widescreen needs more computer power. On slower Macs, busy world-map scenes with
 
 ## Your saves
 
-- **Basic** updates earlier Basic versions in place. Close the old app, replace it with the new one, and your campaign carries on. Saves live in `~/Library/Application Support/Shandalar Basic`, and the app keeps verified backups.
-- **Pro** keeps its own saves in `~/Library/Application Support/Shandalar Pro` and starts with a new campaign. It never touches your Basic saves. Please don't open a Pro save in Basic: cards past 500 and the extra decks would be lost.
-
-Before every launch, both apps make a verified backup of your campaign and keep the three newest. If the game's files ever go missing or get damaged, just open the app again and it restores the newest backup.
+- **Basic:** if you already play Basic 1.1 or newer, install 1.2 over it. Quit the game, drag the new Shandalar.app over the old one in Applications, and open it. Your campaign carries on where you left off. Saves stay in `~/Library/Application Support/Shandalar Basic`, and the app keeps verified backups.
+- **Pro:** a separate app with its own saves in `~/Library/Application Support/Shandalar Pro`. It starts a new campaign and never touches your Basic saves. Don't open a Pro save in Basic: cards past 500 and the extra decks would be lost.
 
 ## Known issues
 
