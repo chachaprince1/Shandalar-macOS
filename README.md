@@ -69,7 +69,7 @@ Widescreen needs more computer power. On slower Macs, busy world-map scenes with
 
 **Yes, you can install Basic 1.2 right over your older version.** Quit the game, replace the old app with the new one, and your campaign will be there when you open it.
 
-**Pro is a separate app, so it doesn't replace Basic.** It starts a new campaign. Your Basic campaign isn't carried over to Pro, but it isn't touched either, and you can keep playing both.
+**Pro is a separate app, so it doesn't replace Basic.** The first time you open it, it asks if you want to bring your Basic campaign over. Your Basic campaign stays where it is, so you can keep playing both.
 
 Saves are kept outside the app, in `~/Library/Application Support/Shandalar Basic` and `~/Library/Application Support/Shandalar Pro`. Please don't copy a Pro save into Basic: cards past 500 and the extra decks would be lost.
 
@@ -87,8 +87,8 @@ I'll keep fixing reported bugs. Please [open an issue](https://github.com/chacha
 
 ---
 SHA-256
-- `Shandalar-macOS-basic-1.2.0-universal.zip`: `580697e8491be000b21df3d57f8229c5b38267256b36c454c18f9046b48b70c1`
-- `Shandalar-macOS-pro-1.2.0-universal.zip`: `3c318dc627e98e30c3127b8377a747cba190eed1911bf22b07e1d7bbc7bf75e6`
+- `Shandalar-macOS-basic-1.2.0-universal.zip`: `5d99d30bb0b55fc2f556144f0e3653c05560f37cd74a198a0ccf84b1671c9745`
+- `Shandalar-macOS-pro-1.2.0-universal.zip`: `9a89c3bb98e52dc89ea496ec636c998d1489bddfbb93b43d33f328d23e687f7f`
 
 ## What version of Shandalar is this?
 
